@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mushakbozlik - Yangi Yil 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tooplate-fireworks-style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    
+    <div class="year-display">
+        <span class="year-line1">Nuriddinov</span>
+        <span class="year-line2">Otabek</span>
+    </div>
+
+    <div class="ui-container">
+        <button class="fullscreen-btn" id="fullscreenBtn" title="Toggle Fullscreen">⛶</button>
+        
+        <button class="eye-btn" id="toggleUI" title="Toggle UI Visibility">
+            <span class="eye-icon">👁</span>
+        </button>
+        
+        <div class="developer-credit">
+            Yaratuvchi <a rel="nofollow" href="#" target="_blank">Nuriddinov</a>
+        </div>
+
+        <header>
+            <h1>Mushakbozlik</h1>
+            <p class="subtitle"></p>
+        </header>
+
+        <div class="instructions">
+            <h2>Hohlagan joyingizni bosing</h2>
+            <p>Ranglarni o'zgartirish mumin</p>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <span class="control-label">Ranglar</span>
+                <div class="color-palette">
+                    <div class="color-option burgundy active" data-color="#FF5A6E"></div>
+                    <div class="color-option gold" data-color="#FFD700"></div>
+                    <div class="color-option emerald" data-color="#3FE0A0"></div>
+                    <div class="color-option purple" data-color="#B377FF"></div>
+                    <div class="color-option champagne" data-color="#FFFEF7"></div>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <span class="control-label">Uslubi</span>
+                <div class="firework-types">
+                    <button class="type-btn active" data-type="burst">Burst</button>
+                    <button class="type-btn" data-type="ring">Ring</button>
+                    <button class="type-btn" data-type="willow">Willow</button>
+                    <button class="type-btn" data-type="spiral">Spiral</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <span class="control-label">Auto</span>
+                <div class="action-buttons">
+                    <button class="action-btn" id="autoShow">
+                        <span class="play-icon">▶</span>
+                        <span class="stop-icon">⏹</span>
+                        <span class="button-text">Play</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="tooplate-fireworks-composer.js"></script>
+</body>
+</html>
